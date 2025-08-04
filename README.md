@@ -1,4 +1,4 @@
-# 🥗 Foodiary Monorepo
+# 🥗 Foodiary
 
 This monorepo contains the complete source code for the **Foodiary** project — a modern mobile application for tracking meals and nutrition using AI-powered image and audio recognition.
 
